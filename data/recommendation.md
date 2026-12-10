@@ -1,51 +1,52 @@
-# Hakim League — Week 13 (2026) — Consolation Pool
+# Hakim League — Week 14 (2026) — Consolation Pool
 
 - Lives model: **1 remaining** — 1 realized loss(es) already deducted, 1 bought back (out on next loss)
 - Double-Dip team: **BAL** (usable 2×; 3× if also the Wk6 loser)
-- Win-prob sources: odds-api:28
+- Win-prob sources: odds-api:30
 - Public pick %: survivorgrid
 - Opponent roster: all_picks.csv (70 entrants, 32 alive)
 - Teams used: LAC×1, TB×1, SF×1, MIN×1, HOU×1, NYJ×1, WAS×1, KC×1, LA×1
 
-## ✅ Week 13 pick: **BUF (Buffalo Bills)**
-- Market win probability: **79.3%**  |  public 2.4%
-- **Expected weeks survived (of 18, 1 lives): 3.6**
-- P(reach season end still alive) = 20.3%  ·  P(never lose all year) = 20.3%
-- Expected cumulative point differential: +77.0 (deep tiebreaker only)
-- Implied plan: `W13:BUF  W14:CHI  W15:GB+SEA  W16:CIN  W17:JAX  W18:DEN`
+## ✅ Week 14 pick: **DET (Detroit Lions)**
+- Market win probability: **79.1%**  |  public 14.6%
+- **Expected weeks survived (of 18, 1 lives): 3.1**
+- P(reach season end still alive) = 28.1%  ·  P(never lose all year) = 28.1%
+- Expected cumulative point differential: +65.0 (deep tiebreaker only)
+- Implied plan: `W14:DET  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX`
 
 ## Optimal season plan (this pool)
-`W13:DEN  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX`
-- E[weeks survived] = **4.0** / 18  ·  P(reach end alive) = 28.8%  ·  P(never lose) = 28.8%  ·  E[pt diff] = +91.5
+`W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX`
+- E[weeks survived] = **3.4** / 18  ·  P(reach end alive) = 32.2%  ·  P(never lose) = 32.2%  ·  E[pt diff] = +71.0
 - Double-Dip **BAL** used in weeks: (held in reserve)
 
 ## Ranked options
 |   rank | team   |   win_% |   public_% |   E[wks] |   P(end)_% |   E[pt diff] | plan                                           |
 |-------:|:-------|--------:|-----------:|---------:|-----------:|-------------:|:-----------------------------------------------|
-|      1 | BUF    |    79.3 |        2.4 |     3.57 |       20.3 |         77   | W13:BUF  W14:CHI  W15:GB+SEA  W16:CIN  W17:JAX |
-|      2 | CIN    |    75   |        1.9 |     3.42 |       21.5 |         78.5 | W13:CIN  W14:CHI  W15:GB+SEA  W16:DET  W17:BUF |
-|      3 | DEN    |    90.8 |       38.2 |     4    |       28.8 |         91.5 | W13:DEN  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF |
-|      4 | SEA    |    71.8 |        2.1 |     3.28 |       20.6 |         78.5 | W13:SEA  W14:CHI  W15:GB+DEN  W16:CIN  W17:BUF |
-|      5 | PHI    |    67.1 |        2.2 |     3.21 |       21.3 |         79.5 | W13:PHI  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF |
-|      6 | DET    |    67.9 |        8   |     3.24 |       21.6 |         80   | W13:DET  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF |
-|      7 | CHI    |    59.6 |        0.4 |     2.92 |       18.2 |         74.5 | W13:CHI  W14:DET  W15:GB+SEA  W16:CIN  W17:BUF |
-|      8 | GB     |    70.1 |       21.1 |     3.18 |       19.1 |         76   | W13:GB  W14:CHI  W15:SEA+DEN  W16:CIN  W17:BUF |
-|      9 | PIT    |    44.7 |        0.2 |     2.48 |       14.2 |         72.5 | W13:PIT  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF |
-|     10 | JAX    |    40.4 |        0   |     2.33 |       12.2 |         70   | W13:JAX  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF |
-|     11 | TEN    |    34.1 |        0.1 |     2.13 |       10.8 |         71.5 | W13:TEN  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF |
-|     12 | ARI    |    32.9 |        0   |     2.09 |       10.5 |         70.5 | W13:ARI  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF |
-|     13 | ATL    |    32.1 |        0   |     2.06 |       10.2 |         70   | W13:ATL  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF |
-|     14 | NO     |    29.9 |        0   |     1.99 |        9.5 |         69   | W13:NO  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF  |
-|     15 | NYG    |    29   |        0   |     1.96 |        9.2 |         68.5 | W13:NYG  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF |
-|     16 | DAL    |    28.2 |        0.1 |     1.93 |        8.9 |         68.5 | W13:DAL  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF |
-|     17 | CAR    |    26   |        0   |     1.86 |        8.2 |         68   | W13:CAR  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF |
-|     18 | CLE    |    25   |        0   |     1.82 |        7.9 |         68   | W13:CLE  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF |
-|     19 | NE     |    20.7 |        0   |     1.68 |        6.6 |         65.5 | W13:NE  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF  |
-|     20 | MIA    |     9.2 |        0   |     1.3  |        2.9 |         58.5 | W13:MIA  W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF |
+|      1 | DET    |    79.1 |       14.6 |     3.11 |       28.1 |         65   | W14:DET  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX |
+|      2 | CHI    |    90.8 |       34.3 |     3.42 |       32.2 |         71   | W14:CHI  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX |
+|      3 | JAX    |    72.1 |        0.3 |     2.92 |       24.6 |         60.5 | W14:JAX  W15:GB+SEA  W16:CIN  W17:BUF  W18:DEN |
+|      4 | SEA    |    75   |        7.3 |     2.79 |       22.2 |         60   | W14:SEA  W15:GB+DEN  W16:CIN  W17:BUF  W18:JAX |
+|      5 | CAR    |    68.7 |       16.2 |     2.83 |       24.4 |         61   | W14:CAR  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX |
+|      6 | DEN    |    59.1 |        3.9 |     2.57 |       21   |         58   | W14:DEN  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX |
+|      7 | CLE    |    61.2 |        9.3 |     2.63 |       21.7 |         58.5 | W14:CLE  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX |
+|      8 | PHI    |    56.6 |        1.4 |     2.51 |       20.1 |         58   | W14:PHI  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX |
+|      9 | BAL    |    55.6 |        0.3 |     2.48 |       19.8 |         58   | W14:BAL  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX |
+|     10 | BUF    |    57.1 |        0.4 |     2.48 |       16.6 |         51   | W14:BUF  W15:GB+SEA  W16:CIN  W17:JAX  W18:DEN |
+|     11 | LV     |    58   |        7.7 |     2.54 |       20.6 |         58   | W14:LV  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX  |
+|     12 | IND    |    43.4 |        0   |     2.16 |       15.4 |         53   | W14:IND  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX |
+|     13 | CIN    |    42   |        0.1 |     2.08 |       13.7 |         50.5 | W14:CIN  W15:GB+SEA  W16:DET  W17:BUF  W18:JAX |
+|     14 | ATL    |    38.8 |        0.1 |     2.03 |       13.8 |         52.5 | W14:ATL  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX |
+|     15 | GB     |    42.9 |        0   |     1.95 |       11.2 |         43   | W14:GB  W15:SEA+DEN  W16:CIN  W17:BUF  W18:JAX |
+|     16 | NE     |    31.7 |        0.2 |     1.84 |       11.3 |         51   | W14:NE  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX  |
+|     17 | NO     |    31.3 |        0   |     1.83 |       11.1 |         50   | W14:NO  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX  |
+|     18 | PIT    |    27.9 |        0.1 |     1.74 |        9.9 |         49   | W14:PIT  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX |
+|     19 | NYG    |    25   |        0   |     1.66 |        8.9 |         48   | W14:NYG  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX |
+|     20 | TEN    |    20.9 |        0   |     1.56 |        7.4 |         46   | W14:TEN  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX |
+|     21 | MIA    |     9.2 |        0   |     1.24 |        3.3 |         40   | W14:MIA  W15:GB+SEA  W16:CIN  W17:BUF  W18:JAX |
 
 ## Charts
-- `week_13_hakim_win_probability.png`
-- `week_13_hakim_pick_distribution.png`
-- `week_13_hakim_best_picks.png`
-- `week_13_hakim_teams_remaining.png`
-- `week_13_hakim_ranked_table.png`
+- `week_14_hakim_win_probability.png`
+- `week_14_hakim_pick_distribution.png`
+- `week_14_hakim_best_picks.png`
+- `week_14_hakim_teams_remaining.png`
+- `week_14_hakim_ranked_table.png`
