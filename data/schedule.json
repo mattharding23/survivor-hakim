@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "week": 14,
-  "generated_at": "2026-12-10T04:57:10.688526+00:00",
+  "week": 15,
+  "generated_at": "2026-12-16T22:06:10.665830+00:00",
   "games": [
     {
       "game_id": "2026_01_NE_SEA",
@@ -2711,12 +2711,12 @@
       "gameday": "2026-12-10",
       "home": "NE",
       "away": "MIN",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": 189.0,
-      "away_moneyline": -228.0,
+      "played": true,
+      "home_score": 9.0,
+      "away_score": 10.0,
+      "winner": "MIN",
+      "home_moneyline": 195.0,
+      "away_moneyline": -235.0,
       "spread_line": -4.5
     },
     {
@@ -2725,12 +2725,12 @@
       "gameday": "2026-12-13",
       "home": "BAL",
       "away": "TB",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": -139.0,
-      "away_moneyline": 117.0,
+      "played": true,
+      "home_score": 32.0,
+      "away_score": 33.0,
+      "winner": "TB",
+      "home_moneyline": -135.0,
+      "away_moneyline": 114.0,
       "spread_line": 2.5
     },
     {
@@ -2739,13 +2739,13 @@
       "gameday": "2026-12-13",
       "home": "CAR",
       "away": "NO",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": -245.0,
-      "away_moneyline": 203.0,
-      "spread_line": 5.5
+      "played": true,
+      "home_score": 52.0,
+      "away_score": 35.0,
+      "winner": "CAR",
+      "home_moneyline": -280.0,
+      "away_moneyline": 229.0,
+      "spread_line": 6.0
     },
     {
       "game_id": "2026_14_KC_CIN",
@@ -2753,12 +2753,12 @@
       "gameday": "2026-12-13",
       "home": "CIN",
       "away": "KC",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": 122.0,
-      "away_moneyline": -144.0,
+      "played": true,
+      "home_score": 30.0,
+      "away_score": 20.0,
+      "winner": "CIN",
+      "home_moneyline": 111.0,
+      "away_moneyline": -131.0,
       "spread_line": -2.5
     },
     {
@@ -2767,13 +2767,13 @@
       "gameday": "2026-12-13",
       "home": "CLE",
       "away": "ATL",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": -177.0,
-      "away_moneyline": 149.0,
-      "spread_line": 3.0
+      "played": true,
+      "home_score": 27.0,
+      "away_score": 13.0,
+      "winner": "CLE",
+      "home_moneyline": -188.0,
+      "away_moneyline": 158.0,
+      "spread_line": 3.5
     },
     {
       "game_id": "2026_14_TEN_DET",
@@ -2781,12 +2781,12 @@
       "gameday": "2026-12-13",
       "home": "DET",
       "away": "TEN",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": -541.0,
-      "away_moneyline": 410.0,
+      "played": true,
+      "home_score": 31.0,
+      "away_score": 24.0,
+      "winner": "DET",
+      "home_moneyline": -531.0,
+      "away_moneyline": 404.0,
       "spread_line": 9.5
     },
     {
@@ -2795,13 +2795,13 @@
       "gameday": "2026-12-13",
       "home": "MIA",
       "away": "CHI",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": 800.0,
-      "away_moneyline": -1320.0,
-      "spread_line": -15.5
+      "played": true,
+      "home_score": 23.0,
+      "away_score": 29.0,
+      "winner": "CHI",
+      "home_moneyline": 900.0,
+      "away_moneyline": -1580.0,
+      "spread_line": -16.5
     },
     {
       "game_id": "2026_14_DEN_NYJ",
@@ -2809,12 +2809,12 @@
       "gameday": "2026-12-13",
       "home": "NYJ",
       "away": "DEN",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": 129.0,
-      "away_moneyline": -153.0,
+      "played": true,
+      "home_score": 22.0,
+      "away_score": 24.0,
+      "winner": "DEN",
+      "home_moneyline": 155.0,
+      "away_moneyline": -185.0,
       "spread_line": -3.0
     },
     {
@@ -2823,13 +2823,13 @@
       "gameday": "2026-12-13",
       "home": "PHI",
       "away": "IND",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": -138.0,
-      "away_moneyline": 117.0,
-      "spread_line": 2.5
+      "played": true,
+      "home_score": 0.0,
+      "away_score": 27.0,
+      "winner": "IND",
+      "home_moneyline": -157.0,
+      "away_moneyline": 132.0,
+      "spread_line": 3.0
     },
     {
       "game_id": "2026_14_HOU_WAS",
@@ -2837,12 +2837,12 @@
       "gameday": "2026-12-13",
       "home": "WAS",
       "away": "HOU",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": 132.0,
-      "away_moneyline": -157.0,
+      "played": true,
+      "home_score": 22.0,
+      "away_score": 19.0,
+      "winner": "WAS",
+      "home_moneyline": 137.0,
+      "away_moneyline": -163.0,
       "spread_line": -3.0
     },
     {
@@ -2851,12 +2851,12 @@
       "gameday": "2026-12-13",
       "home": "LV",
       "away": "LAC",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": -159.0,
-      "away_moneyline": 134.0,
+      "played": true,
+      "home_score": 18.0,
+      "away_score": 41.0,
+      "winner": "LAC",
+      "home_moneyline": -165.0,
+      "away_moneyline": 139.0,
       "spread_line": 3.0
     },
     {
@@ -2865,13 +2865,13 @@
       "gameday": "2026-12-13",
       "home": "SEA",
       "away": "NYG",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": -362.0,
-      "away_moneyline": 290.0,
-      "spread_line": 7.5
+      "played": true,
+      "home_score": 38.0,
+      "away_score": 10.0,
+      "winner": "SEA",
+      "home_moneyline": -469.0,
+      "away_moneyline": 363.0,
+      "spread_line": 9.5
     },
     {
       "game_id": "2026_14_LA_SF",
@@ -2879,13 +2879,13 @@
       "gameday": "2026-12-13",
       "home": "SF",
       "away": "LA",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": -269.0,
-      "away_moneyline": 221.0,
-      "spread_line": 5.5
+      "played": true,
+      "home_score": 27.0,
+      "away_score": 12.0,
+      "winner": "SF",
+      "home_moneyline": -241.0,
+      "away_moneyline": 200.0,
+      "spread_line": 4.5
     },
     {
       "game_id": "2026_14_BUF_GB",
@@ -2893,12 +2893,12 @@
       "gameday": "2026-12-13",
       "home": "GB",
       "away": "BUF",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": 121.0,
-      "away_moneyline": -143.0,
+      "played": true,
+      "home_score": 37.0,
+      "away_score": 40.0,
+      "winner": "BUF",
+      "home_moneyline": 128.0,
+      "away_moneyline": -151.0,
       "spread_line": -2.5
     },
     {
@@ -2907,13 +2907,13 @@
       "gameday": "2026-12-14",
       "home": "JAX",
       "away": "PIT",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": -299.0,
-      "away_moneyline": 244.0,
-      "spread_line": 6.5
+      "played": true,
+      "home_score": 27.0,
+      "away_score": 9.0,
+      "winner": "JAX",
+      "home_moneyline": -256.0,
+      "away_moneyline": 211.0,
+      "spread_line": 5.5
     },
     {
       "game_id": "2026_15_SF_LAC",
@@ -2925,9 +2925,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": 690.0,
-      "away_moneyline": -1060.0,
-      "spread_line": -13.5
+      "home_moneyline": 482.0,
+      "away_moneyline": -660.0,
+      "spread_line": -10.5
     },
     {
       "game_id": "2026_15_SEA_PHI",
@@ -2939,9 +2939,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": 342.0,
-      "away_moneyline": -437.0,
-      "spread_line": -7.5
+      "home_moneyline": 466.0,
+      "away_moneyline": -630.0,
+      "spread_line": -11.5
     },
     {
       "game_id": "2026_15_CHI_BUF",
@@ -2953,9 +2953,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": -123.0,
-      "away_moneyline": 104.0,
-      "spread_line": 1.5
+      "home_moneyline": -149.0,
+      "away_moneyline": 126.0,
+      "spread_line": 3.0
     },
     {
       "game_id": "2026_15_CIN_CAR",
@@ -2967,8 +2967,8 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": 158.0,
-      "away_moneyline": -188.0,
+      "home_moneyline": 160.0,
+      "away_moneyline": -191.0,
       "spread_line": -3.5
     },
     {
@@ -2981,9 +2981,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": -1280.0,
-      "away_moneyline": 780.0,
-      "spread_line": 14.5
+      "home_moneyline": -880.0,
+      "away_moneyline": 600.0,
+      "spread_line": 13.5
     },
     {
       "game_id": "2026_15_JAX_HOU",
@@ -2995,9 +2995,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": -102.0,
-      "away_moneyline": -116.0,
-      "spread_line": -1.5
+      "home_moneyline": -155.0,
+      "away_moneyline": 131.0,
+      "spread_line": 3.0
     },
     {
       "game_id": "2026_15_CLE_NYG",
@@ -3009,8 +3009,8 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": -148.0,
-      "away_moneyline": 125.0,
+      "home_moneyline": -150.0,
+      "away_moneyline": 127.0,
       "spread_line": 3.0
     },
     {
@@ -3023,8 +3023,8 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": -145.0,
-      "away_moneyline": 123.0,
+      "home_moneyline": -138.0,
+      "away_moneyline": 116.0,
       "spread_line": 2.5
     },
     {
@@ -3037,9 +3037,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": -257.0,
-      "away_moneyline": 212.0,
-      "spread_line": 6.0
+      "home_moneyline": -351.0,
+      "away_moneyline": 281.0,
+      "spread_line": 6.5
     },
     {
       "game_id": "2026_15_IND_TEN",
@@ -3051,9 +3051,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": -140.0,
-      "away_moneyline": 118.0,
-      "spread_line": 2.5
+      "home_moneyline": -107.0,
+      "away_moneyline": -110.0,
+      "spread_line": -1.5
     },
     {
       "game_id": "2026_15_ATL_WAS",
@@ -3065,8 +3065,8 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": -238.0,
-      "away_moneyline": 197.0,
+      "home_moneyline": -244.0,
+      "away_moneyline": 202.0,
       "spread_line": 5.5
     },
     {
@@ -3079,9 +3079,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": 149.0,
-      "away_moneyline": -177.0,
-      "spread_line": -3.0
+      "home_moneyline": 181.0,
+      "away_moneyline": -218.0,
+      "spread_line": -4.5
     },
     {
       "game_id": "2026_15_DAL_LA",
@@ -3093,9 +3093,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": -260.0,
-      "away_moneyline": 214.0,
-      "spread_line": 6.5
+      "home_moneyline": -185.0,
+      "away_moneyline": 156.0,
+      "spread_line": 3.0
     },
     {
       "game_id": "2026_15_DEN_LV",
@@ -3107,9 +3107,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": 177.0,
-      "away_moneyline": -212.0,
-      "spread_line": -4.5
+      "home_moneyline": 261.0,
+      "away_moneyline": -323.0,
+      "spread_line": -7.0
     },
     {
       "game_id": "2026_15_DET_MIN",
@@ -3121,9 +3121,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": -142.0,
-      "away_moneyline": 120.0,
-      "spread_line": 2.5
+      "home_moneyline": -213.0,
+      "away_moneyline": 178.0,
+      "spread_line": 4.5
     },
     {
       "game_id": "2026_15_NE_KC",
@@ -3135,9 +3135,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": -546.0,
-      "away_moneyline": 413.0,
-      "spread_line": 9.5
+      "home_moneyline": -620.0,
+      "away_moneyline": 459.0,
+      "spread_line": 10.5
     },
     {
       "game_id": "2026_16_HOU_PHI",
@@ -3149,9 +3149,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
+      "home_moneyline": 251.0,
+      "away_moneyline": -310.0,
+      "spread_line": -6.5
     },
     {
       "game_id": "2026_16_GB_CHI",
@@ -3163,9 +3163,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
+      "home_moneyline": -240.0,
+      "away_moneyline": 199.0,
+      "spread_line": 4.5
     },
     {
       "game_id": "2026_16_BUF_DEN",
@@ -3177,9 +3177,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
+      "home_moneyline": 128.0,
+      "away_moneyline": -152.0,
+      "spread_line": -2.5
     },
     {
       "game_id": "2026_16_LA_SEA",
@@ -3191,9 +3191,37 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
+      "home_moneyline": -232.0,
+      "away_moneyline": 193.0,
+      "spread_line": 4.5
+    },
+    {
+      "game_id": "2026_16_CIN_IND",
+      "week": 16,
+      "gameday": "2026-12-26",
+      "home": "IND",
+      "away": "CIN",
+      "played": false,
+      "home_score": null,
+      "away_score": null,
+      "winner": null,
+      "home_moneyline": 368.0,
+      "away_moneyline": -476.0,
+      "spread_line": -7.5
+    },
+    {
+      "game_id": "2026_16_WAS_MIN",
+      "week": 16,
+      "gameday": "2026-12-26",
+      "home": "MIN",
+      "away": "WAS",
+      "played": false,
+      "home_score": null,
+      "away_score": null,
+      "winner": null,
+      "home_moneyline": -295.0,
+      "away_moneyline": 240.0,
+      "spread_line": 6.5
     },
     {
       "game_id": "2026_16_TB_ATL",
@@ -3205,9 +3233,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
+      "home_moneyline": 161.0,
+      "away_moneyline": -192.0,
+      "spread_line": -3.5
     },
     {
       "game_id": "2026_16_CLE_BAL",
@@ -3219,23 +3247,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
-    },
-    {
-      "game_id": "2026_16_CIN_IND",
-      "week": 16,
-      "gameday": "2026-12-27",
-      "home": "IND",
-      "away": "CIN",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
+      "home_moneyline": -129.0,
+      "away_moneyline": 109.0,
+      "spread_line": 2.5
     },
     {
       "game_id": "2026_16_LAC_MIA",
@@ -3247,23 +3261,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
-    },
-    {
-      "game_id": "2026_16_WAS_MIN",
-      "week": 16,
-      "gameday": "2026-12-27",
-      "home": "MIN",
-      "away": "WAS",
-      "played": false,
-      "home_score": null,
-      "away_score": null,
-      "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
+      "home_moneyline": 148.0,
+      "away_moneyline": -176.0,
+      "spread_line": -3.5
     },
     {
       "game_id": "2026_16_ARI_NO",
@@ -3275,9 +3275,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
+      "home_moneyline": -177.0,
+      "away_moneyline": 149.0,
+      "spread_line": 3.5
     },
     {
       "game_id": "2026_16_NE_NYJ",
@@ -3289,9 +3289,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
+      "home_moneyline": -138.0,
+      "away_moneyline": 117.0,
+      "spread_line": 2.5
     },
     {
       "game_id": "2026_16_CAR_PIT",
@@ -3303,9 +3303,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
+      "home_moneyline": -131.0,
+      "away_moneyline": 111.0,
+      "spread_line": 2.5
     },
     {
       "game_id": "2026_16_TEN_LV",
@@ -3317,9 +3317,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
+      "home_moneyline": -148.0,
+      "away_moneyline": 125.0,
+      "spread_line": 2.5
     },
     {
       "game_id": "2026_16_SF_KC",
@@ -3331,9 +3331,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
+      "home_moneyline": 118.0,
+      "away_moneyline": -139.0,
+      "spread_line": -2.5
     },
     {
       "game_id": "2026_16_JAX_DAL",
@@ -3345,9 +3345,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
+      "home_moneyline": 153.0,
+      "away_moneyline": -183.0,
+      "spread_line": -3.5
     },
     {
       "game_id": "2026_16_NYG_DET",
@@ -3359,9 +3359,9 @@
       "home_score": null,
       "away_score": null,
       "winner": null,
-      "home_moneyline": null,
-      "away_moneyline": null,
-      "spread_line": null
+      "home_moneyline": -280.0,
+      "away_moneyline": 230.0,
+      "spread_line": 6.5
     },
     {
       "game_id": "2026_17_BAL_CIN",
